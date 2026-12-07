@@ -89,6 +89,7 @@ MiLink 融合设备中心所需的设备身份、能力和运行状态，使这�
 | Dreame / TheAstro | OpenPro S2 电量、充电与四档音效已复核；Dreame Flo S2 家族外推 |
 | SWARMOO / 贝壳王子 | MO3 PRO 双耳电量、盒电量及四态已复核；单耳控制继续跟踪 |
 | Technics EAH-AZ | AZ80 实机验证：组件电量、三态控制；其他 EAH-AZ TWS 公开协议探测 |
+| Sennheiser / 森海塞尔 | MOMENTUM 4 Wireless 原版实测，维护版待复核。ACCENTUM Wireless、ACCENTUM True Wireless 按参考协议适配。三款均支持整机电量和三态，MOMENTUM 4 另支持抗风噪 |
 | StarRing / 籁特易耳 | Ultra 实机验证；其他型号使用标准耳机回退 |
 | Bose | QuietComfort Headphones 实机验证；已登记 BMAP 产品按产品身份和控制方言细化 |
 | Edifier / 漫步者 | W860NB PRO、花再 Evo Pro、FitClip Ultra 实机验证；FitBuds Turbo 原版实测、维护布局待复核；其他已登记型号协议探测 |
@@ -171,7 +172,7 @@ HyperEars 的源码、开发历史、Issue、Pull Request、完整文档和原�
 ## 许可与声明
 
 HyperEars 以 [GNU GPL-3.0-only](https://github.com/silverpoetry/HyperEars/blob/main/LICENSE)
-发布。本项目与 Xiaomi、vivo、iQOO、OPPO、Panasonic、Technics、Bose、Edifier、
+发布。本项目与 Xiaomi、vivo、iQOO、OPPO、Panasonic、Technics、Sennheiser、Bose、Edifier、
 ROSESELSA、NiceHCK、MOONDROP、荣耀、华为、QCY、Sony、Samsung 及相关品牌无关；商标和产品名称
 仅用于兼容性描述。
 
