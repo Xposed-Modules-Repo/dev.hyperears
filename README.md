@@ -88,7 +88,8 @@ MiLink 融合设备中心所需的设备身份、能力和运行状态，使这�
 | OPPO Enco | Air2 Pro、Free4、X3、Air5 参考协议；其他 Enco 型号使用家族协议确认 |
 | OnePlus | Buds 4 自动识别、组件电量与三态；维护版已复核，其他已登记 Buds / Buds Pro 代际家族探测 |
 | Dreame / TheAstro | OpenPro S2 电量、充电与四档音效已复核；Dreame Flo S2 家族外推 |
-| SWARMOO / 贝壳王子 | MO3 PRO 双耳电量、盒电量及四态已复核；单耳控制继续跟踪 |
+| 戴灵 / DAILING | T3 左右耳电量、降噪、关闭、通透和游戏模式已复核 |
+| SWARMOO / 贝壳王子 | MO3 PRO 左右耳与盒电量、四态控制、单耳模式切换已复核 |
 | Technics EAH-AZ | AZ80 实机验证：组件电量、三态控制；其他 EAH-AZ TWS 公开协议探测 |
 | Sennheiser / 森海塞尔 | MOMENTUM 4 Wireless 原版实测，维护版待复核。ACCENTUM Wireless、ACCENTUM True Wireless 按参考协议适配。三款均支持整机电量和三态，MOMENTUM 4 另支持抗风噪 |
 | StarRing / 籁特易耳 | Ultra 实机验证；其他型号使用标准耳机回退 |
@@ -98,7 +99,7 @@ MiLink 融合设备中心所需的设备身份、能力和运行状态，使这�
 | NiceHCK / YuanDao | OriG in 公开实现；其他型号使用标准耳机回退 |
 | MOONDROP / 水月雨 | Robin 公开协议；Pudding 自适应降噪与抗风噪、MIRAGE 和 ZZZ-ANGELS-OWS 维护版已复核；PILL 左右耳电量实测；其他标准回退 |
 | 荣耀 | X5s Pro 实机验证；协议确认后提供组件电量和降噪、关闭、通透 |
-| 华为 | 5i、Pro 3、FreeClip 2 实机验证；FreeClip 2 仅组件电量；其他型号公开实现或家族探测 |
+| 华为 | 5i、Pro 3、FreeClip 一代和二代实机验证。两代 FreeClip 均仅提供组件电量。其他型号为公开实现或家族探测 |
 | QCY | Crossky C50S 公开协议；同协议家族进行协议确认，其他型号使用标准耳机回退 |
 | Sony | WF-1000XM6、WH-1000XM4 实机验证；其他已登记型号公开实现或家族探测 |
 | Samsung Galaxy Buds | Buds2 Pro 原版实测、维护版待复核；其他已登记型号参考实现或家族外推，按有效回报开放组件电量、噪声与触控设置 |
