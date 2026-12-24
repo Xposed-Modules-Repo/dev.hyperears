@@ -1,11 +1,12 @@
 # HyperEars
 
 [源码仓库][source] · [English][english] · [兼容性][compatibility] ·
-[安装指南][installation] · [问题排查][troubleshooting]
+[型号速查][models] · [安装指南][installation] · [问题排查][troubleshooting]
 
 [source]: https://github.com/silverpoetry/HyperEars
 [english]: https://github.com/silverpoetry/HyperEars/blob/main/README_EN.md
 [compatibility]: https://github.com/silverpoetry/HyperEars/blob/main/docs/compatibility.md
+[models]: https://github.com/silverpoetry/HyperEars/blob/main/docs/models.md
 [installation]: https://github.com/silverpoetry/HyperEars/blob/main/docs/installation.md
 [troubleshooting]: https://github.com/silverpoetry/HyperEars/blob/main/docs/troubleshooting.md
 
@@ -15,6 +16,14 @@ MiLink 融合设备中心所需的设备身份、能力和运行状态，使这�
 
 模块不替换 Android 的 A2DP/HFP 音频链路，不接管配对、通话或音频路由。私有控制通道
 仅由确实需要协议遥测的设备会话建立。
+
+## 5.0.0 更新
+
+- 设置菜单从点选位置展开，只有当前行高亮。切换标签后可以接着上下滑动列表，侧滑返回在松手确认后播放退场动画。
+- 应用和融合设备中心卡片支持简体中文、繁体中文、英语、韩语、日语。卡片跟随 MiLink 的语言。在「关于 → 兼容性」中可按完整型号、别名或多语言关键词搜索。
+- 修复附近其他设备可能挡住当前耳机连接提示的问题。LSPosed 暂时无法同步设置时，保留本地修改，服务恢复后再同步。
+
+覆盖安装后，请在 HyperEars 设置中重启蓝牙和 MiLink，或重启手机。[完整更新说明](https://github.com/silverpoetry/HyperEars/releases/tag/v5.0.0)
 
 ## 功能
 
@@ -31,8 +40,8 @@ MiLink 融合设备中心所需的设备身份、能力和运行状态，使这�
 - 在“设置 → 调试 → 强制适配器”中为指定设备选择协议探测入口，可按品牌和型号搜索。
   选择后重新建立该设备的模块会话，切回自动识别即可恢复；控制能力仍须有效协议响应确认。
 - 应用提供 Miuix 与 Material 3 两套可切换界面；没有已保存界面偏好时默认使用 Miuix。
-  Miuix 可配置明暗模式、界面缩放、菜单栏模糊和悬浮菜单栏，4.0.0 起使用上游 HyperOS 风格
-  悬浮底栏并提供实际组件预览。Material 3 保持原生字体、系统动态配色与标准底栏。
+  Miuix 可配置明暗模式、界面缩放和悬浮底栏。模糊开关同时控制菜单、弹窗、返回键和底栏。
+  Material 3 使用原生字号、系统动态配色和标准底栏。
 - FitClip Ultra 在协议确认后使用 MiLink 原生模式卡片提供“标准模式 / 游戏模式”，
   不会因此声明耳机具有降噪能力。
 - FitBuds Turbo 在协议确认后提供四态降噪与游戏模式，抗风噪和游戏开关分别按有效状态显示。
@@ -108,7 +117,7 @@ MiLink 融合设备中心所需的设备身份、能力和运行状态，使这�
 “公开实现”“参考协议”和“家族确认”不等于 HyperEars 实机验证。家族适配器默认不
 开放未经确认的私有写能力；只有收到合法协议响应后，才向 MiLink 发布对应电量或噪声
 控制能力。具体型号、证据等级、判型条件和开放能力以
-[完整兼容性矩阵](https://github.com/silverpoetry/HyperEars/blob/main/docs/compatibility.md)为准。
+[型号速查][models]与[兼容性说明][compatibility]为准。
 
 FitBuds Turbo 与 Buds2 Pro 的原版实测记录保留，维护版实机复核继续跟踪；MIRAGE 协议维护版已复核。
 新版 Bose 卡片修复已通过布局与模式映射测试，实际显示和点击仍待设备复核。
