@@ -24,19 +24,16 @@ HyperEars 支持以下品牌的部分型号。点击品牌，查看对应耳机�
 - [水月雨 MOONDROP](https://github.com/silverpoetry/HyperEars/blob/main/docs/models.md#moondrop--水月雨) · [弱水时砂 ROSESELSA](https://github.com/silverpoetry/HyperEars/blob/main/docs/models.md#roseselsa--弱水时砂) · [NiceHCK / YuanDao](https://github.com/silverpoetry/HyperEars/blob/main/docs/models.md#nicehck--yuandao) · [籁特易耳 StarRing](https://github.com/silverpoetry/HyperEars/blob/main/docs/models.md#starring--籁特易耳)
 - [QCY](https://github.com/silverpoetry/HyperEars/blob/main/docs/models.md#qcy) · [戴灵 DAILING](https://github.com/silverpoetry/HyperEars/blob/main/docs/models.md#戴灵--dailing) · [贝壳王子 SWARMOO](https://github.com/silverpoetry/HyperEars/blob/main/docs/models.md#swarmoo--贝壳王子) · [Dreame / TheAstro](https://github.com/silverpoetry/HyperEars/blob/main/docs/models.md#dreame--theastro)
 
-连接华为 FreeClip 后，可分别查看左右耳和充电盒电量。使用索尼 WH-1000XM4 时，可查看整机电量，切换降噪和环境声。更多机型见[分项实测记录](https://github.com/silverpoetry/HyperEars/blob/main/docs/models.md#分项复核记录)。
+连接华为 FreeClip 后，可分别查看左右耳和充电盒电量。使用索尼 WH-1000XM4 时，可查看整机电量，切换降噪和环境声。更多机型见[分项实测记录][tests]。
 
-## 5.0.0 更新
+## 5.100.0 更新
 
-- HyperEars 和融合设备中心的耳机卡片支持简体中文、繁体中文、英语、日语和韩语。
-- 「关于 → 兼容性」支持按型号代码、别名和多语言关键词搜索耳机。
-- 更新页面转场和弹窗动画，减少上下滚动列表时误切换标签页的情况。
-- 重构耳机识别流程。启动时只读取型号资料，连接耳机时才创建匹配的适配器，减少重复初始化。
-- 耳机重连后会忽略旧连接返回的数据。厂商 App 接管耳机时，HyperEars 会取消尚未发出的控制指令。
-- 修复部分情况下连接提示不显示、设置更改丢失的问题。
-- 新增[耳机型号速查][models]和[分项实测记录][tests]，按功能整理了[安装指南][installation]和[问题排查][troubleshooting]。
+- 首页点耳机图标可以选色。九种耳机外形支持五种预设颜色和自定义颜色，每副耳机单独保存。支持的连接弹窗、超级岛和融合设备中心会跟随配色。
+- 新增 QCY MeloBuds N20（HT20）双耳电量与三态控制。修复 Sony WH-1000XM6 在部分固件上不显示噪声控制的问题。
+- Galaxy Buds 的触控总开关和支持机型上的语音检测保留在卡片里。详细手势在 Galaxy Wearable 调整，切换触控开关时保留原有手势设置。
+- 优化图片存储和启动时的系统接口查找，减少重复扫描。
 
-覆盖安装后，请在 HyperEars 设置中重启蓝牙和 MiLink，或重启手机。[完整更新说明](https://github.com/silverpoetry/HyperEars/releases/tag/v5.0.0)
+覆盖安装后，请在 HyperEars 设置中重启蓝牙和 MiLink，或重启手机。[完整更新说明](https://github.com/silverpoetry/HyperEars/releases/tag/v5.100.0)
 
 ## 安装和作用域
 
@@ -49,6 +46,7 @@ HyperEars 支持以下品牌的部分型号。点击品牌，查看对应耳机�
 
 ## 常用功能
 
+- **耳机颜色**可以在首页点设备名左侧的耳机图标修改。在「设置 → 调试」中可预览[耳机款式与连接动画](https://github.com/silverpoetry/HyperEars/blob/main/docs/headset-artwork.md)。
 - **连接提示**默认使用智能模式，在桌面显示弹窗，在应用内显示超级岛。可在“连接时显示”中切换或关闭。
 - 开启**保留充电盒电量**后，耳机暂时读不到盒电量时会显示本次连接的上一次读数，标注“（缓存）”。断开连接后清除。
 - **低电量提醒**可分别设置耳机和充电盒的提醒阈值。需要允许 HyperEars 发送通知，缓存读数不会触发提醒。
