@@ -26,14 +26,23 @@ HyperEars 支持以下品牌的部分型号。点击品牌，查看对应耳机�
 
 连接华为 FreeClip 后，可分别查看左右耳和充电盒电量。使用索尼 WH-1000XM4 时，可查看整机电量，切换降噪和环境声。更多机型见[分项实测记录][tests]。
 
-## 5.100.0 更新
+## 5.100.1 更新
+
+- 修复平板横屏、分屏等可用高度较小时，设备信息弹窗的「关闭」按钮被挤压的问题。查看配色、连接记录和融合设备中心记录时，也可以滚动正文并随时关闭弹窗。
+- Miuix 的噪声模式列表支持上下滚动，窗口较小时也能选到最后一项。
+
+感谢 [Ianzb](https://github.com/silverpoetry/HyperEars/issues/184) 提供平板截图。
+
+[5.100.1 完整说明](https://github.com/silverpoetry/HyperEars/releases/tag/v5.100.1)
+
+### 5.100.0 主要功能
 
 - 首页点耳机图标可以选色。九种耳机外形支持五种预设颜色和自定义颜色，每副耳机单独保存。支持的连接弹窗、超级岛和融合设备中心会跟随配色。
 - 新增 QCY MeloBuds N20（HT20）双耳电量与三态控制。修复 Sony WH-1000XM6 在部分固件上不显示噪声控制的问题。
 - Galaxy Buds 的触控总开关和支持机型上的语音检测保留在卡片里。详细手势在 Galaxy Wearable 调整，切换触控开关时保留原有手势设置。
 - 优化图片存储和启动时的系统接口查找，减少重复扫描。
 
-覆盖安装后，请在 HyperEars 设置中重启蓝牙和 MiLink，或重启手机。[完整更新说明](https://github.com/silverpoetry/HyperEars/releases/tag/v5.100.0)
+覆盖安装后，请在 HyperEars 设置中重启蓝牙和 MiLink，或重启手机。[5.100.0 完整说明](https://github.com/silverpoetry/HyperEars/releases/tag/v5.100.0)
 
 ## 安装和作用域
 
